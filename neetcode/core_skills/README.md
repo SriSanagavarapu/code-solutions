@@ -4,4 +4,4 @@ Completion Status: 1/45
 
 | Problem | Difficulty | Solution |
 | --- | --- | --- |
-| [Design Dynamic Array (Resizable Array)](https://neetcode.io/problems/dynamicArray) | Easy | [Python](/dynamicArray.py) |
+| [Design Dynamic Array (Resizable Array)](https://neetcode.io/problems/dynamicArray) | Easy | [Python](python_solutions/dynamicArray.py) |
